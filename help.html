@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>دليل استخدام SafeComment AI | User Guide</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f0f2f5; color: #1c1e21; margin: 0; padding: 24px; line-height: 1.6; }
+    .container { max-width: 760px; margin: 0 auto; background: #fff; padding: 28px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+    .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e4e6eb; padding-bottom: 16px; margin-bottom: 20px; }
+    h1 { font-size: 22px; margin: 0; color: #1877f2; }
+    h2 { font-size: 17px; color: #050505; margin-top: 22px; border-right: 4px solid #1877f2; padding-right: 10px; }
+    html[dir="ltr"] h2 { border-right: none; border-left: 4px solid #1877f2; padding-right: 0; padding-left: 10px; }
+    .lang-btn { background: #e7f3ff; color: #1877f2; border: none; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-weight: bold; }
+    .lang-btn:hover { background: #dbe7f2; }
+    code { background: #f0f2f5; padding: 2px 6px; border-radius: 4px; font-family: monospace; color: #d63384; }
+    ul, ol { padding-inline-start: 22px; }
+    li { margin-bottom: 8px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1 id="pageTitle">🛡️ دليل استخدام SafeComment AI</h1>
+      <button class="lang-btn" id="toggleLangBtn">English 🌐</button>
+    </div>
+
+    <!-- المحتوى العربي -->
+    <div id="arContent">
+      <p>إضافة ذكية لمتصفح Google Chrome تعمل بالذكاء الاصطناعي لفحص التعليقات والصور العربية (مع دعم متقدم للهجات المحلية) على فيسبوك، ورصد التنمر والسخرية الجارحة وخطاب الكراهية لحظياً أثناء التصفح.</p>
+      
+      <h2>✨ أبرز المميزات</h2>
+      <ul>
+        <li><strong>فهم عميق للهجات العربية:</strong> التمييز الدقيق بين المزاح البريء والدعاء وبين التنمر والإساءة الفعلية.</li>
+        <li><strong>فحص النصوص والصور معاً:</strong> تحليل التعليقات المكتوبة والصور المرفقة (Memes) لكشف المحتوى المسيء.</li>
+        <li><strong>فلتر اللغة التلقائي:</strong> تجاهل المنشورات الأجنبية تلقائياً للتركيز على المحتوى العربي وتوفير استهلاك المفتاح.</li>
+        <li><strong>مرونة كاملة (BYOK):</strong> استخدم مفتاح API المجاني الخاص بك من <strong>Google Gemini</strong> أو <strong>Groq</strong>.</li>
+      </ul>
+
+      <h2>⚙️ خطوات الإعداد السريع</h2>
+      <ol>
+        <li>احصل على مفتاح API مجاني من منصة <strong>Google AI Studio</strong> (أو Groq).</li>
+        <li>اضغط على أيقونة الإضافة 🛡️ في شريط المتصفح العلوي.</li>
+        <li>اختر مزود الذكاء الاصطناعي، والصق مفتاحك في الحقل المخصص، ثم اضغط <strong>حفظ وتطبيق الإعدادات</strong>.</li>
+        <li>أعد تحميل صفحة فيسبوك (<code>F5</code>) ليبدأ الرادار بالعمل تلقائياً.</li>
+      </ol>
+
+      <h2>🧭 التحكم أثناء التصفح</h2>
+      <ul>
+        <li><strong>شارة التنبيه:</strong> تظهر تلقائياً فوق التعليقات أو الصور المسيئة (درجة 6/10 فأكثر) مع توضيح السبب باختصار.</li>
+        <li><strong>زر التجاهل (✖ تجاهل):</strong> يتيح لك إخفاء التنبيه عن أي تعليق إذا رغبت بذلك.</li>
+      </ul>
+
+      <h2>🔒 الخصوصية والأمان</h2>
+      <p>تُحفظ إعداداتك ومفاتيحك محلياً داخل ذاكرة متصفحك فقط (<code>chrome.storage.local</code>)، ولا تقوم الإضافة بتخزين نصوص تعليقاتك أو إرسالها لأي خادم خارجي سوى مزود الذكاء الاصطناعي الذي تختاره بنفسك.</p>
+    </div>
+
+    <!-- المحتوى الإنجليزي -->
+    <div id="enContent" class="hidden">
+      <p>An AI-powered browser extension designed to analyze Arabic comments and images (with advanced support for local dialects) on Facebook in real time, detecting bullying, harsh sarcasm, and hate speech while browsing.</p>
+      
+      <h2>✨ Key Features</h2>
+      <ul>
+        <li><strong>Deep Arabic Dialect Understanding:</strong> Accurately distinguishes between harmless humor, prayers, and genuine verbal abuse.</li>
+        <li><strong>Text & Image Analysis:</strong> Scans both written comments and attached images/memes for toxic content.</li>
+        <li><strong>Auto Non-Arabic Filter:</strong> Automatically skips non-Arabic posts to focus on Arabic content and save API quota.</li>
+        <li><strong>Flexible BYOK Mode:</strong> Use your own free API key from <strong>Google Gemini</strong> or <strong>Groq</strong>.</li>
+      </ul>
+
+      <h2>⚙️ Quick Setup</h2>
+      <ol>
+        <li>Get a free API key from <strong>Google AI Studio</strong> (or Groq).</li>
+        <li>Click the SafeComment AI shield icon 🛡️ in your browser toolbar.</li>
+        <li>Select your AI provider, paste your API key, and click <strong>Save & Apply Settings</strong>.</li>
+        <li>Refresh your Facebook tab (<code>F5</code>) to start real-time scanning.</li>
+      </ol>
+
+      <h2>🧭 On-Page Controls</h2>
+      <ul>
+        <li><strong>Alert Badge:</strong> Appears automatically above toxic comments or images (score 6/10 or higher) with a brief reason.</li>
+        <li><strong>Ignore Button (✖):</strong> Allows you to dismiss any alert badge on the page.</li>
+      </ul>
+
+      <h2>🔒 Privacy & Security</h2>
+      <p>Your API keys and preferences are stored strictly locally inside your browser (<code>chrome.storage.local</code>). The extension does not store your comment history or send data to any third-party server other than your chosen AI provider.</p>
+    </div>
+  </div>
+
+  <script src="help.js"></script>
+</body>
+</html>

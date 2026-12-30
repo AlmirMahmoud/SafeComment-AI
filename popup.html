@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 280px;
+      font-family: system-ui, -apple-system, sans-serif;
+      padding: 15px;
+      background-color: #f8fafc;
+      color: #1e293b;
+      text-align: center;
+    }
+    h3 { margin-top: 0; color: #0f172a; font-size: 16px; }
+    .card {
+      background: #ffffff;
+      padding: 12px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      border: 1px solid #e2e8f0;
+      text-align: right;
+    }
+    label { font-weight: bold; display: block; margin-bottom: 5px; font-size: 13px; }
+    select, input {
+      width: 100%;
+      padding: 8px;
+      box-sizing: border-box;
+      border-radius: 6px;
+      border: 1px solid #cbd5e1;
+      margin-bottom: 10px;
+      font-size: 13px;
+    }
+    .stats-box {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 12px;
+    }
+    .count { font-size: 26px; font-weight: bold; color: #ef4444; }
+    button {
+      width: 100%;
+      padding: 9px;
+      border: none;
+      border-radius: 7px;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    #saveSettingsBtn { background-color: #1877f2; color: white; }
+    #saveSettingsBtn:hover { background-color: #166fe5; }
+    #resetCountBtn { background-color: #e2e8f0; color: #475569; margin-bottom: 6px; }
+    #resetCountBtn:hover { background-color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <h3>🛡️ رادار التعليقات السلبية</h3>
+
+  <div class="card">
+    <label for="aiProviderSelect">اختر مزود الذكاء الاصطناعي:</label>
+    <select id="aiProviderSelect">
+      <option value="google">سحابة Google Gemini (موصى به)</option>
+      <option value="groq">سحابة Groq (فائق السرعة)</option>
+    </select>
+
+    <label for="userApiKeyInput">مفتاح API الخاص بك:</label>
+    <input type="password" id="userApiKeyInput" placeholder="أدخل مفتاح Gemini (AIzaSy...)" />
+
+    <label style="display: flex; align-items: center; gap: 6px; font-weight: normal; cursor: pointer; margin-bottom: 10px;">
+      <input type="checkbox" id="autoBlurCheckbox" style="width: auto; margin: 0;" />
+      <span>طمس التعليقات والصور المسيئة تلقائياً</span>
+    </label>
+
+
+    <button id="saveSettingsBtn">💾 حفظ وتطبيق الإعدادات</button>
+    <div id="settingsStatus" style="font-size: 12px; color: #10b981; margin-top: 6px; text-align: center;"></div>
+  </div>
+
+  <div class="stats-box">
+    <div style="font-size: 13px; color: #64748b;">المخالفات المرصودة في جلستك</div>
+    <div class="count" id="toxicCount">0</div>
+  </div>
+
+  <button id="resetCountBtn">🔄 تصفير العداد</button>
+
+  <div style="text-align: center; margin-top: 8px; border-top: 1px solid #e2e8f0; padding-top: 8px;">
+    <a href="help.html" target="_blank" style="color: #1877f2; text-decoration: none; font-size: 13px; font-weight: bold;">
+      📖 دليل الاستخدام / User Guide
+    </a>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
